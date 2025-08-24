@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Safe Notes</h1>
+
+    <div class="options">
+      <button id="showCreate">Create Note</button>
+      <button id="showAccess">Access Note</button>
+    </div>
+
+    <!-- Create Note Section -->
+    <div id="createSection" class="section">
+      <h2>Create a New Note</h2>
+      <input type="text" id="creator" placeholder="Creator Name">
+      <input type="password" id="createPassword" placeholder="Set Note Password">
+      <textarea id="noteContent" placeholder="Write your secret note here..."></textarea>
+      <button id="createNoteBtn">Create Note</button>
+      <p id="newNoteId"></p>
+    </div>
+
+    <!-- Access Note Section -->
+    <div id="accessSection" class="section">
+      <h2>Access a Note</h2>
+      <input type="text" id="accessNoteId" placeholder="Enter Note ID">
+      <input type="password" id="accessPassword" placeholder="Enter Note Password">
+      <button id="accessNoteBtn">Access Note</button>
+      <div id="noteDisplay" class="note-display" style="display:none;">
+        <p><strong>Creator:</strong> <span id="displayCreator"></span></p>
+        <p><strong>Note:</strong></p>
+        <textarea id="displayContent" readonly></textarea>
+        <button id="copyBtn">Copy Note</button>
+      </div>
+      <p id="accessError" class="error"></p>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
